@@ -11,6 +11,27 @@
 
 <body>
     <section>
+        <img class="myslides" src="pizza-3010062_960_720.jpg" style="height: 500px;">
+        <img class="myslides" src="cupcakes-1133146_960_720.jpg" style="height: 500px;">
+        <img class="myslides" src="pancakes-2291908_960_720.jpg" style="height: 500px;">
+    </section>
+    <script>
+        var myIndex = 0;
+        carousel();
+
+        function carousel() {
+            var i;
+            var x = document.getElementsByClassName("myslides");
+            for (i = 0; i < x.length; i++) {
+                x[i].style.display = "none";
+            }
+            myIndex++;
+            if (myIndex > x.length) { myIndex = 1 }
+            x[myIndex - 1].style.display = "block";
+            setTimeout(carousel, 3000)
+        }
+    </script>
+    <section>
         <div class="topnav">
             <a class="active" href="add.html">Home</a>
             <a href="#aboutme">About me</a>
@@ -109,27 +130,6 @@
             </span>
         </div>
     </div>
-<section>
-    <img class="myslides" src="pizza-3010062_960_720.jpg" style="height: 500px;">
-    <img class="myslides" src="cupcakes-1133146_960_720.jpg" style="height: 500px;">
-    <img class="myslides" src="pancakes-2291908_960_720.jpg" style="height: 500px;">
-</section>
-<script>
-    var myIndex = 0;
-    carousel();
-
-    function carousel() {
-        var i;
-        var x = document.getElementsByClassName("myslides");
-        for (i = 0; i < x.length; i++) {
-            x[i].style.display = "none";
-        }
-        myIndex++;
-        if (myIndex > x.length) { myIndex = 1 }
-        x[myIndex - 1].style.display = "block";
-        setTimeout(carousel, 3000)
-    }
-</script>
 </body>
 
 </html>
