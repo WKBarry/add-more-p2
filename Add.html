@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <section>
+        <div class="topnav">
+            <a class="active" href="add.html">Home</a>
+            <a href="#aboutme">About me</a>
+            <a href="#Gallery">#Gallery</a>
+            <a href="#contact us">Contact_us</a>
+        </div><br>
+        <span class="border trans" style="font-size: 40px;">
+            <center>Welcome to our website</center>
+        </span><br>
+    </section>
+    <h2>
+        <center>American cuisine</center>
+    </h2>
+    <p>American cuisine consists of the cooking style and traditional dishes prepared in the United States, an
+        especially
+        diverse culture in a large country with a long history of immigration. It principally derives from a mixing of
+        European
+        cuisine, Native American and Alaskan cuisine, and African American cuisine, known as soul food.[1] The
+        Northeast,
+        Midwest, Mid-Atlantic, South, West, Southwest, and insular areas all have distinctive elements, reflecting local
+        food
+        resources, local demographics, and local innovation. These developments have also given some states and cities
+        distinctive elements.</p>
+    <br>
+    <div class="pimg1">
+        <div class="ptext">
+            <span class="border trans">
+                Image one text
+                <p>Pizza</p>
+                <p>
+                    <img src="pizza-3010062_960_720.jpg"
+                        style="width: 400px;height: 400px;margin-left: 15px;float: right;">
+                    Pizza[a][1] is an Italian, specifically Neapolitan, dish typically consisting of a flat base of
+                    leavened wheat-based
+                    dough topped with tomato, cheese, and other ingredients, baked at a high temperature, traditionally
+                    in a wood-fired
+                    oven.The term pizza was first recorded in 997 AD, in a Latin manuscript from the southern Italian
+                    town of Gaeta, in Lazio, on
+                    the border with Campania.[2] Raffaele Esposito is often credited for creating the modern pizza in
+                    Naples.[3][4][5][6] In
+                    2009, Neapolitan pizza[7] was registered with the European Union as a traditional speciality
+                    guaranteed (TSG) dish. In
+                    2017, the art of making Neapolitan pizza was included on UNESCO's list of intangible cultural
+                    heritage.[8]
+                </p>
+            </span>
+        </div>
+    </div>
+    <br><br><br><br><br><br><br><br><br><br><br><br>
+    <div class="pimg2">
+        <div class="ptext">
+            <span class="border trans">
+                Image two text
+                <p>pancakes</p>
+                <p>
+                    <img src="pancakes-2291908_960_720.jpg"
+                        style="width: 400px;height: 400px;margin-left: 15px;float: right;">
+                    A pancake, also known as a hotcake, griddlecake, or flapjack, is a flat type of batter bread like
+                    cake, often thin and
+                    round, prepared from a starch-based batter that may contain eggs, milk, and butter, and then cooked
+                    on a hot surface
+                    such as a griddle or frying pan. Archaeological evidence suggests that pancakes were probably eaten
+                    in prehistoric
+                    societies.[1]
+
+                    The pancake's shape and structure varies worldwide. In England, pancakes are often unleavened and
+                    are thin. In Scotland
+                    and North America, a leavening agent is used (typically baking powder) creating a thick fluffy
+                    pancake. A crêpe is a
+                    thin pancake of Breton origin cooked on one or both sides in a special pan or crepe maker to achieve
+                    a lacelike network
+                    of fine bubbles. A well-known variation originating from southeast Europe is palatschinke, a thin
+                    moist pancake fried on
+                    both sides and filled with jam, cream cheese, chocolate, or ground walnuts, but many other
+                    fillings—sweet or savoury—can
+                    also be used.
+                </p>
+            </span>
+        </div>
+    </div>
+    <br><br><br><br><br><br><br><br><br><br><br><br>
+    <div class="pimg3">
+        <div class="ptext">
+            <span class="border trans">
+                Image three text
+                <p>cupcakes</p>
+                <p>
+                    <img src="cupcakes-1133146_960_720.jpg"
+                        style="width: 400px;height: 400px;margin-left: 15px;float: right;">
+                    A cupcake (AmE, CanE), fairy cake (BrE), or bun (IrE) is a small cake designed to serve one person,
+                    which may be baked
+                    in a small thin paper or aluminum cup. As with larger cakes, frosting, icing and various other cake
+                    decorations such as
+                    fruit and candy may be applied.
+                </p>
+            </span>
+        </div>
+    </div>
+<section>
+    <img class="myslides" src="pizza-3010062_960_720.jpg" style="height: 500px;">
+    <img class="myslides" src="cupcakes-1133146_960_720.jpg" style="height: 500px;">
+    <img class="myslides" src="pancakes-2291908_960_720.jpg" style="height: 500px;">
+</section>
+<script>
+    var myIndex = 0;
+    carousel();
+
+    function carousel() {
+        var i;
+        var x = document.getElementsByClassName("myslides");
+        for (i = 0; i < x.length; i++) {
+            x[i].style.display = "none";
+        }
+        myIndex++;
+        if (myIndex > x.length) { myIndex = 1 }
+        x[myIndex - 1].style.display = "block";
+        setTimeout(carousel, 3000)
+    }
+</script>
+</body>
+
+</html>
